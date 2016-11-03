@@ -1,5 +1,7 @@
 If you're like me, you've been working on some ASP.NET MVC and fighting with the ASP.NET WebForms Microsoft Report Viewer control. I decided that I had had enough and wanted to build my own...so here it is! I hope you find it useful.
 
+If you clone the code and run the example project in your environment, you should be able to modify the ReportController to use your credentials and your report path along with setting up one of your reports and you can see the magic happen.
+
 ![Example Image](https://github.com/alanjuden/MvcReportViewer/blob/master/Example.png)
 
 My design relies on the following Javascript libraries (but yours doesn't have to):
