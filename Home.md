@@ -1,6 +1,6 @@
 If you're like me, you've been working on some ASP.NET MVC and fighting with the ASP.NET WebForms Microsoft Report Viewer control. I decided that I had had enough and wanted to build my own...so here it is! I hope you find it useful.
 
-[Example Image](https://github.com/alanjuden/MvcReportViewer/blob/master/Example.png)
+![Example Image](https://github.com/alanjuden/MvcReportViewer/blob/master/Example.png)
 
 My design relies on the following Javascript libraries (but yours doesn't have to):
 
