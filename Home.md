@@ -1,4 +1,4 @@
-For more in depth directions, [Custom MVC ReportViewer](http://alanjuden.com/2016/11/10/mvc-net-core-report-viewer/)
+For more in depth directions, [head over to my blog post](http://alanjuden.com/2016/11/10/mvc-net-core-report-viewer/)
 
 If you're like me, you've been working on some ASP.NET MVC and fighting with the ASP.NET WebForms Microsoft Report Viewer control. I decided that I had had enough and wanted to build my own...so here it is! I hope you find it useful.
 
